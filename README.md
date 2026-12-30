@@ -230,4 +230,5 @@ Retail and wholesale (gym/akhada, architect, furniture-maker) rates are availabl
 - Product prices are indicative 2026 retail rates for the demo; imagery includes AI-generated representative product/owner photographs and licensed-stock workshop photos.
 #   a n j a l i - b r o t h e r  
  #   a n j a l i - b r o t h e r  
+ #   a n j a l i - p a d m a j i - b r o t h e r -  
  
