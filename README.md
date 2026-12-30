@@ -229,4 +229,5 @@ Retail and wholesale (gym/akhada, architect, furniture-maker) rates are availabl
 - Cart/orders/reviews/profile/price overrides are stored in `localStorage` keys prefixed `apb_` and sync to MongoDB through the API when available.
 - Product prices are indicative 2026 retail rates for the demo; imagery includes AI-generated representative product/owner photographs and licensed-stock workshop photos.
 #   a n j a l i - b r o t h e r  
+ #   a n j a l i - b r o t h e r  
  
